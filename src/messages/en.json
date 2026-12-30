@@ -309,5 +309,96 @@
     "nextLbl": "Next case study",
     "nextTitle": "Forzive — gym management SaaS",
     "nextCta": "View Forzive"
+  },
+  "Bento": {
+    "role": "Senior Full-Stack · Founding Engineer · SaaS Founder",
+    "title": "I build and ship products end to end.",
+    "lede": "13+ years taking software from an empty repo to paying customers. Remote from Honduras, UTC‑6.",
+    "terminalLabel": "Interactive terminal",
+    "prompt": "type help",
+    "years": "years shipping production software",
+    "open": "Open to remote roles",
+    "overlap": "Full US business-hours overlap",
+    "stack": "Core stack",
+    "previously": "Previously",
+    "previouslyNote": "Payments, healthcare scheduling, SaaS platforms",
+    "ctaLabel": "Hiring a senior or founding engineer?",
+    "cta": "Let's talk",
+    "visit": "Visit {name}",
+    "caseStudy": "Read the case study",
+    "close": "Close",
+    "themeLabel": "Theme",
+    "tip": "Tip: type theme matrix in the terminal",
+    "projects": {
+      "forzive": {
+        "meta": "Co-founder · 2024 – now",
+        "blurb": "Gym SaaS with biometric access and an AI planner",
+        "sub": "Co-founder & lead engineer",
+        "points": [
+          "Multi-tenant Next.js + Prisma + PostgreSQL platform with per-gym subdomains.",
+          "ZKTeco biometric door access through a multi-tenant API, plus a hardware simulator.",
+          "AI workout planner on the Claude API; real-time updates with LISTEN/NOTIFY and Redis."
+        ]
+      },
+      "bevorah": {
+        "meta": "Founder · 2026 – now",
+        "blurb": "Property-management SaaS for landlords",
+        "sub": "Founder & engineer",
+        "points": [
+          "Units, tenants, signed contracts, documents, maintenance requests and rent tracking.",
+          "Stripe card payments plus cash and transfers with receipt review.",
+          "Ran go-to-market myself: SEO, paid Meta campaigns, short-form video, outbound."
+        ]
+      },
+      "playflow": {
+        "meta": "Founder · 2024 – now",
+        "blurb": "Tournament platform for clubs",
+        "sub": "Founder & full-stack engineer",
+        "points": [
+          "Brackets, scheduling and multi-category tournaments on Next.js and Firebase.",
+          "Stripe subscriptions with tiers and trials, a club CRM and OpenAI features."
+        ]
+      },
+      "gocaba": {
+        "meta": "Founder · 2026 – now",
+        "blurb": "Front-desk app for hourly motels",
+        "sub": "Founder & engineer",
+        "points": [
+          "Live room grid with check-in and check-out, extras and vehicle plates.",
+          "Shift close with cash reconciliation in Lempiras, so the drawer always balances.",
+          "In-room QR app for guests; the owner keeps control remotely."
+        ]
+      },
+      "pilot": {
+        "meta": "How I work",
+        "blurb": "My AI agent fleet: agents code, I review and ship",
+        "sub": "Internal platform",
+        "points": [
+          "TypeScript hub and workers over WebSockets that run Claude Code agents on Windows, macOS and Linux.",
+          "Agents pick up tasks and open pull requests; I review and merge.",
+          "Driven from Discord and a custom Alexa skill; self-updating workers; Docker and GitHub Actions."
+        ]
+      }
+    },
+    "term": {
+      "welcome": "welcome to aroqueb.com",
+      "hint": "type help, or tap a command below",
+      "help": "commands:\n  whoami · projects · stack · resume · contact · lang\n  open <forzive|bevorah|playflow|gocaba|pilot>\n  theme <light|dark|matrix|synth|paper>\n  clear",
+      "whoami": "Armando Roque — senior full-stack & founding engineer.\n13+ years · founder of Forzive, Bevorah, Playflow and Gocaba · UTC-6, remote.",
+      "projects": "forzive/   bevorah/   playflow/   gocaba/   pilot/\n→ try: open forzive",
+      "stack": "typescript · react · next.js · node · postgres · prisma · aws · stripe · claude-api",
+      "contact": "roque09215@gmail.com\nlinkedin.com/in/armando-roque-547914133\ngithub.com/roque510",
+      "resume": "fetching resume.pdf … done",
+      "themeSet": "theme → {name}",
+      "themeUnknown": "unknown theme. try: light dark matrix synth paper",
+      "opening": "opening {name}…",
+      "noProject": "no such project. try: open forzive",
+      "notFound": "command not found: {cmd} · type help",
+      "sudoHire": "[sudo] permission granted ✓ opening your mail app…",
+      "sudo": "nice try. armando is not in the sudoers file… unless you hire him",
+      "exit": "there is no escape. try open forzive instead",
+      "lang": "switching to Spanish…",
+      "toastHire": "Great choice. Let's talk!"
+    }
   }
 }
