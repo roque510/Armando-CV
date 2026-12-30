@@ -790,3 +790,8 @@ html[data-hero="bold"] .stats.row .num { font-size: clamp(30px, 4vw, 44px); }
 .article-cover { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: var(--r-card); border: 1px solid var(--border); margin: 8px 0 32px; }
 :root[data-skin="paper"] .brand-logo, :root[data-skin="light"] .brand-logo { filter: invert(1); }
 .nav-links a { white-space: nowrap; }
+/* Article text follows the skin on light backgrounds (the base rules use dark-theme greys). */
+:root[data-skin="paper"] .prose, :root[data-skin="light"] .prose { color: var(--fg); }
+:root[data-skin="paper"] .callout, :root[data-skin="light"] .callout { color: var(--fg); }
+:root[data-skin="paper"] .callout b, :root[data-skin="light"] .callout b { color: var(--fg-strong); }
+:root[data-skin="matrix"] .prose, :root[data-skin="synth"] .prose { color: var(--fg); }
