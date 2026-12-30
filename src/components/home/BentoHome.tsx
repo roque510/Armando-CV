@@ -15,8 +15,8 @@ const PROJECTS: { key: ProjectKey; name: string; url?: string; host: string; cas
   { key: "forzive", name: "Forzive", url: "https://forzive.com", host: "forzive.com", caseSlug: "forzive", grad: s.g1, img: "/projects/forzive.jpg" },
   { key: "bevorah", name: "Bevorah", url: "https://bevorah.com", host: "bevorah.com", grad: s.g2, img: "/projects/bevorah.jpg" },
   { key: "playflow", name: "Playflow", url: "https://playflow-games.com", host: "playflow-games.com", caseSlug: "playflow", grad: s.g3, img: "/projects/playflow.jpg" },
-  { key: "gocaba", name: "Gocaba", host: "gocaba", grad: s.g5 },
-  { key: "pilot", name: "Pilot", host: "pilot", grad: s.g4 },
+  { key: "gocaba", name: "Gocaba", url: "https://gocaba.app", host: "gocaba.app", grad: s.g5, img: "/projects/gocaba.jpg" },
+  { key: "pilot", name: "Pilot", host: "pilot", grad: s.g4, img: "/projects/pilot.jpg" },
 ];
 const STACK = ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "AWS", "Stripe", "Claude API"];
 const CHIPS = ["help", "projects", "open gocaba", "theme matrix", "theme synth", "lang", "sudo hire armando"];
