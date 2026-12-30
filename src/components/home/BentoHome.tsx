@@ -11,10 +11,10 @@ const SKINS = ["light", "dark", "matrix", "synth", "paper"] as const;
 type Skin = (typeof SKINS)[number];
 
 type ProjectKey = "forzive" | "bevorah" | "playflow" | "gocaba" | "pilot";
-const PROJECTS: { key: ProjectKey; name: string; url?: string; host: string; caseSlug?: string; grad: string }[] = [
-  { key: "forzive", name: "Forzive", url: "https://forzive.com", host: "forzive.com", caseSlug: "forzive", grad: s.g1 },
-  { key: "bevorah", name: "Bevorah", url: "https://bevorah.com", host: "bevorah.com", grad: s.g2 },
-  { key: "playflow", name: "Playflow", url: "https://playflow.games", host: "playflow.games", caseSlug: "playflow", grad: s.g3 },
+const PROJECTS: { key: ProjectKey; name: string; url?: string; host: string; caseSlug?: string; grad: string; img?: string }[] = [
+  { key: "forzive", name: "Forzive", url: "https://forzive.com", host: "forzive.com", caseSlug: "forzive", grad: s.g1, img: "/projects/forzive.jpg" },
+  { key: "bevorah", name: "Bevorah", url: "https://bevorah.com", host: "bevorah.com", grad: s.g2, img: "/projects/bevorah.jpg" },
+  { key: "playflow", name: "Playflow", url: "https://playflow-games.com", host: "playflow-games.com", caseSlug: "playflow", grad: s.g3, img: "/projects/playflow.jpg" },
   { key: "gocaba", name: "Gocaba", host: "gocaba", grad: s.g5 },
   { key: "pilot", name: "Pilot", host: "pilot", grad: s.g4 },
 ];
@@ -24,6 +24,17 @@ const CHIPS = ["help", "projects", "open gocaba", "theme matrix", "theme synth",
 type Line = { id: number; html: string };
 const esc = (v: string) => v.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c] as string);
 const fill = (v: string, vars: Record<string, string>) => v.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+
+function Shot({ p, big }: { p: (typeof PROJECTS)[number]; big?: boolean }) {
+  const cls = `${s.shot} ${big ? s.shotBig : ""} ${p.grad}`;
+  if (!p.img) return <div className={cls}>{p.host}</div>;
+  return (
+    <div className={`${cls} ${s.hasImg}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={p.img} alt={`${p.name} — ${p.host}`} loading="lazy" decoding="async" />
+    </div>
+  );
+}
 
 export default function BentoHome() {
   const t = useTranslations("Bento");
@@ -185,7 +196,7 @@ export default function BentoHome() {
             {PROJECTS.map((p) => (
               <button key={p.key} id={`tile-${p.key}`} type="button" className={tileCls(p.key, s.project)} onClick={() => setOpenKey(p.key)}>
                 <span className={s.arrow} aria-hidden>↗</span>
-                <div className={`${s.shot} ${p.grad}`}>{p.host}</div>
+                <Shot p={p} />
                 <span className={s.label}>{t(`projects.${p.key}.meta`)}</span>
                 <h3>{p.name}</h3>
                 <span className={s.label}>{t(`projects.${p.key}.blurb`)}</span>
@@ -216,7 +227,7 @@ export default function BentoHome() {
       <dialog ref={dlgRef} className={s.dialog} onClose={() => setOpenKey(null)} onClick={(e) => { if (e.target === dlgRef.current) setOpenKey(null); }}>
         {open && (
           <div className={s.dlg}>
-            <div className={`${s.shot} ${s.shotBig} ${open.grad}`}>{open.host}</div>
+            <Shot p={open} big />
             <h2>{open.name}</h2>
             <span className={s.label}>{t(`projects.${open.key}.sub`)}</span>
             <ul>{(t.raw(`projects.${open.key}.points`) as string[]).map((x) => <li key={x}>{x}</li>)}</ul>
