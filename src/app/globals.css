@@ -736,3 +736,56 @@ html[data-hero="bold"] .stats.row .num { font-size: clamp(30px, 4vw, 44px); }
   --accent-line:   rgba(6,182,212,0.30);
   --accent-glow:   rgba(6,182,212,0.55);
 }
+
+/* ---------------------------------------------------------------- Site-wide skins
+   Chosen in the home terminal or the skin bar, stored in localStorage("skin"), applied to <html data-skin>
+   before paint (see [locale]/layout.tsx) so every page renders in the same theme. "dark" is the original look. */
+:root[data-skin="paper"] {
+  --bg: #f4f1ea; --bg-2: #efebe2; --surface-1: #fffdf8; --surface-2: #f7f3ea; --surface-3: #ece6da;
+  --border: rgba(10,10,10,0.10); --border-strong: rgba(10,10,10,0.18); --hairline: rgba(10,10,10,0.07);
+  --fg: #1d1b17; --fg-strong: #0a0a0a; --fg-muted: #5f5a50; --fg-subtle: #8a8478;
+  --accent: #e8461a; --accent-bright: #ff4d1c; --accent-dim: #c43a14; --accent-deep: #8f2a0e;
+  --accent-soft: rgba(255,77,28,0.10); --accent-line: rgba(255,77,28,0.30); --accent-glow: rgba(255,77,28,0.35);
+  --sh-card: 0 1px 2px rgba(0,0,0,0.06); --sh-raised: 0 20px 50px -24px rgba(0,0,0,0.25), 0 0 0 1px rgba(0,0,0,0.04);
+  --sh-glow: 0 18px 50px -20px rgba(255,77,28,0.35);
+  --hdr: rgba(244,241,234,0.78); --hdr-solid: rgba(244,241,234,0.94);
+  color-scheme: light;
+}
+:root[data-skin="light"] {
+  --bg: #f2f3f5; --bg-2: #eceef1; --surface-1: #ffffff; --surface-2: #f6f7f9; --surface-3: #eceff3;
+  --border: rgba(0,0,0,0.09); --border-strong: rgba(0,0,0,0.16); --hairline: rgba(0,0,0,0.06);
+  --fg: #1b1f26; --fg-strong: #0d1014; --fg-muted: #5c6470; --fg-subtle: #858d99;
+  --accent: #0b6e99; --accent-bright: #0e86bb; --accent-dim: #095a7d; --accent-deep: #073f58;
+  --accent-soft: rgba(11,110,153,0.10); --accent-line: rgba(11,110,153,0.30); --accent-glow: rgba(11,110,153,0.35);
+  --sh-card: 0 1px 2px rgba(0,0,0,0.06); --sh-raised: 0 20px 50px -24px rgba(0,0,0,0.22), 0 0 0 1px rgba(0,0,0,0.04);
+  --sh-glow: 0 18px 50px -20px rgba(11,110,153,0.35);
+  --hdr: rgba(242,243,245,0.8); --hdr-solid: rgba(242,243,245,0.95);
+  color-scheme: light;
+}
+:root[data-skin="matrix"] {
+  --bg: #020602; --bg-2: #030803; --surface-1: #06110a; --surface-2: #0a1a10; --surface-3: #0e2416;
+  --border: rgba(57,255,122,0.14); --border-strong: rgba(57,255,122,0.24); --hairline: rgba(57,255,122,0.08);
+  --fg: #8dfca9; --fg-strong: #c6ffd4; --fg-muted: #4fbf70; --fg-subtle: #3a8f54;
+  --accent: #39ff7a; --accent-bright: #6bff9c; --accent-dim: #22cc5a; --accent-deep: #148a3b;
+  --accent-soft: rgba(57,255,122,0.10); --accent-line: rgba(57,255,122,0.30); --accent-glow: rgba(57,255,122,0.45);
+  --sans: var(--mono);
+  --hdr: rgba(2,6,2,0.78); --hdr-solid: rgba(2,6,2,0.94);
+}
+:root[data-skin="synth"] {
+  --bg: #1a0b2e; --bg-2: #1e0d35; --surface-1: #2a1248; --surface-2: #331656; --surface-3: #3d1b66;
+  --border: rgba(255,79,216,0.16); --border-strong: rgba(255,79,216,0.28); --hairline: rgba(255,79,216,0.09);
+  --fg: #ffe6fb; --fg-strong: #ffffff; --fg-muted: #c89be0; --fg-subtle: #9b72b8;
+  --accent: #ff4fd8; --accent-bright: #ff7ae2; --accent-dim: #d93bb6; --accent-deep: #9c2a83;
+  --accent-soft: rgba(255,79,216,0.12); --accent-line: rgba(255,79,216,0.32); --accent-glow: rgba(255,79,216,0.5);
+  --hdr: rgba(26,11,46,0.78); --hdr-solid: rgba(26,11,46,0.94);
+}
+:root[data-skin] .site-header { background: var(--hdr, rgba(8,11,17,0.72)); }
+:root[data-skin] .site-header.scrolled { background: var(--hdr-solid, rgba(8,11,17,0.9)); }
+:root[data-skin="paper"] .portrait-float, :root[data-skin="light"] .portrait-float { background: rgba(255,255,255,0.86); }
+:root[data-skin="paper"] ::selection, :root[data-skin="light"] ::selection { color: var(--fg-strong); }
+:root[data-skin="paper"] .avail, :root[data-skin="light"] .avail { color: var(--fg); }
+
+/* Blog covers */
+.post-thumb .thumb-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.article-cover { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: var(--r-card); border: 1px solid var(--border); margin: 8px 0 32px; }
+:root[data-skin="paper"] .brand-logo, :root[data-skin="light"] .brand-logo { filter: invert(1); }

@@ -44,7 +44,7 @@ export default function BentoHome() {
   // Terminal copy contains "<…|…>" which ICU would read as tags, so it is read raw.
   const term = (k: string) => t.raw(`term.${k}`) as string;
 
-  const [skin, setSkin] = useState<Skin>("dark");
+  const [skin, setSkin] = useState<Skin>("paper");
   const [lines, setLines] = useState<Line[]>([]);
   const [hl, setHl] = useState<string | null>(null);
   const [openKey, setOpenKey] = useState<ProjectKey | null>(null);
@@ -57,10 +57,9 @@ export default function BentoHome() {
   const lineId = useRef(0);
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem("skin");
-      if (saved && (SKINS as readonly string[]).includes(saved)) setSkin(saved as Skin);
-    } catch {}
+    // The layout's inline script already put the saved skin on <html>; mirror it for the buttons.
+    const current = document.documentElement.dataset.skin;
+    if (current && (SKINS as readonly string[]).includes(current)) setSkin(current as Skin);
   }, []);
 
   useEffect(() => {
@@ -86,6 +85,7 @@ export default function BentoHome() {
   }, []);
   const applySkin = (v: Skin) => {
     setSkin(v);
+    document.documentElement.dataset.skin = v;
     try { localStorage.setItem("skin", v); } catch {}
   };
   const flash = (k: string) => {
@@ -163,7 +163,7 @@ export default function BentoHome() {
   const tileCls = (k: string, extra = "") => `${s.tile} ${extra} ${hl === k ? s.hl : ""}`;
 
   return (
-    <div className={s.root} data-skin={skin}>
+    <div className={s.root}>
       <div className={s.wrap}>
         <div className={s.skinbar} role="group" aria-label={t("themeLabel")}>
           {SKINS.map((v) => (

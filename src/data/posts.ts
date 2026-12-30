@@ -15,9 +15,31 @@ export type PostMeta = {
   /** reading time in minutes */
   readingMinutes: number;
   tags: string[];
+  /** optional cover (1200×630), shown on the card and the article */
+  image?: string;
 };
 
 export const POSTS: PostMeta[] = [
+  {
+    id: "ai-coding-agents-fleet",
+    slug: "ai-coding-agents-fleet",
+    category: "ai",
+    glyph: ">_ x4",
+    date: "2026-12-30",
+    readingMinutes: 8,
+    tags: ["AI Agents", "Claude Code", "TypeScript"],
+    image: "/blog/ai-coding-agents-fleet.jpg",
+  },
+  {
+    id: "social-posting-without-bans",
+    slug: "social-posting-without-bans",
+    category: "founder",
+    glyph: "1/day",
+    date: "2026-12-22",
+    readingMinutes: 7,
+    tags: ["Marketing", "Instagram", "TikTok"],
+    image: "/blog/social-posting-without-bans.jpg",
+  },
   {
     id: "cutting-llm-costs",
     slug: "cutting-llm-costs",

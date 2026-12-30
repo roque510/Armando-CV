@@ -66,6 +66,8 @@ const personJsonLd = {
   knowsLanguage: ["en", "es"],
 };
 
+const SKIN_SCRIPT = `try{var s=localStorage.getItem("skin");if(["light","dark","matrix","synth","paper"].indexOf(s)>-1)document.documentElement.setAttribute("data-skin",s)}catch(e){}`;
+
 export default async function LocaleLayout({
   children,
   params,
@@ -78,7 +80,11 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} data-hero="dossier" data-avail="bracket">
+    <html lang={locale} data-hero="dossier" data-avail="bracket" data-skin="paper" suppressHydrationWarning>
+      <head>
+        {/* Apply the visitor's saved skin before first paint so every page matches; paper is the default. */}
+        <script dangerouslySetInnerHTML={{ __html: SKIN_SCRIPT }} />
+      </head>
       <body>
         <script
           type="application/ld+json"

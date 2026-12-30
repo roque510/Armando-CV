@@ -80,13 +80,20 @@ export default function BlogIndex() {
               const meta = (
                 <>
                   <div className={`post-thumb ${THEME[p.category]}`}>
-                    <div className="grid-ov" />
+                    {p.image ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img className="thumb-img" src={p.image} alt="" loading="lazy" width={1200} height={630} />
+                    ) : (
+                      <>
+                        <div className="grid-ov" />
+                        <span className="glyph">{p.glyph}</span>
+                      </>
+                    )}
                     <span className="cat">{t(`cat.${p.category}`)}</span>
-                    <span className="glyph">{p.glyph}</span>
                   </div>
                   <div className="post-body">
                     <div className="post-meta">
-                      <span>{fmt.format(new Date(p.date))}</span>
+                      <span>{fmt.format(new Date(`${p.date}T12:00:00`))}</span>
                       <span className="dot" />
                       <span>{t("minRead", { n: p.readingMinutes })}</span>
                     </div>
