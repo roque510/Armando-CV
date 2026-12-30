@@ -121,7 +121,7 @@ export default function Article({
     year: "numeric",
     month: "long",
     day: "numeric",
-  }).format(new Date(post.date));
+  }).format(new Date(`${post.date}T12:00:00`));
 
   return (
     <>
@@ -151,6 +151,11 @@ export default function Article({
               </span>
             </div>
           </div>
+
+          {post.image && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img className="article-cover" src={post.image} alt={body.title} width={1200} height={630} />
+          )}
 
           <div className="prose">{body.blocks.map(renderBlock)}</div>
 

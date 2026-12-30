@@ -1,7 +1,7 @@
 {
   "Meta": {
     "homeTitle": "Armando Roque — Full Stack Engineer & SaaS Founder",
-    "homeDescription": "Armando Roque — senior full-stack engineer and SaaS founder. 15+ years shipping production software end-to-end. Remote-first from Honduras (UTC-6), bilingual EN/ES. Open to remote roles.",
+    "homeDescription": "Armando Roque — senior full-stack engineer and SaaS founder. 13+ years shipping production software end-to-end. Remote-first from Honduras (UTC-6), bilingual EN/ES. Open to remote roles.",
     "ogDescription": "I build and ship products end-to-end. Senior full-stack engineer & SaaS founder, remote-first, bilingual. Open to remote roles."
   },
   "Nav": {
@@ -24,7 +24,7 @@
     "roles": ["Full Stack Engineer", "SaaS Founder", "Founding Engineer"],
     "headlineLead": "I build and ship",
     "headlineInk": "products end‑to‑end.",
-    "sub": "Senior full-stack engineer and SaaS co-founder with <strong>15+ years</strong> taking software from first commit to paying customers. Remote-first from Honduras <strong>(UTC‑6)</strong>, fully bilingual EN/ES.",
+    "sub": "Senior full-stack engineer and SaaS co-founder with <strong>13+ years</strong> taking software from first commit to paying customers. Remote-first from Honduras <strong>(UTC‑6)</strong>, fully bilingual EN/ES.",
     "lookingTag": "Looking for",
     "lookingText": "<b>Remote senior / founding-engineer roles.</b> Core stack: Next.js · TypeScript · Node · PostgreSQL · AWS.",
     "letsTalk": "Let's talk",
@@ -34,7 +34,7 @@
     "d_role_k": "Role",
     "d_role_v": "<b>Full Stack Engineer</b> & SaaS Founder",
     "d_seniority_k": "Seniority",
-    "d_seniority_v": "<b>Senior</b> · 15+ yrs · end-to-end ownership",
+    "d_seniority_v": "<b>Senior</b> · 13+ yrs · end-to-end ownership",
     "d_avail_k": "Availability",
     "d_avail_v": "Open · Remote",
     "d_tz_k": "Timezone",
@@ -56,12 +56,12 @@
     "titleLine1": "Engineer who ships.",
     "titleLine2": "Founder who builds.",
     "p1": "I'm a senior full-stack engineer who got tired of handing finished code over a wall — so I started <strong>building and shipping my own products</strong>. Today I do both, and both make each other sharper.",
-    "p2": "As an <strong>engineer</strong>, I own the entire path: data model, API, frontend, infrastructure, deploy. I've spent 15+ years across startups and product teams writing TypeScript and Python that holds up in production — and I care about the boring parts that keep it fast and reliable.",
-    "p3": "As a <strong>founder</strong>, I've taken two SaaS products from a blank repository to paying customers — making the architecture, pricing, and UX calls myself. That means I think about the business behind the ticket, not just the ticket.",
+    "p2": "As an <strong>engineer</strong>, I own the entire path: data model, API, frontend, infrastructure, deploy. I've spent 13+ years across startups and product teams writing TypeScript and Python that holds up in production — and I care about the boring parts that keep it fast and reliable.",
+    "p3": "As a <strong>founder</strong>, I've taken four SaaS products from a blank repository to paying customers — making the architecture, pricing, and UX calls myself. That means I think about the business behind the ticket, not just the ticket.",
     "p4": "I work <strong>remote-first from Honduras on Central Time (UTC‑6)</strong> — strong daytime overlap with US and LATAM teams — and I'm fully bilingual in English and Spanish.",
     "facts": [
-      { "title": "15+ years shipping", "sub": "Production full-stack software" },
-      { "title": "2 SaaS products", "sub": "Co-founder — built & operated" },
+      { "title": "13+ years shipping", "sub": "Production full-stack software" },
+      { "title": "4 SaaS products", "sub": "Co-founder — built & operated" },
       { "title": "UTC‑6 · Central", "sub": "Overlaps US + LATAM business hours" },
       { "title": "Bilingual EN / ES", "sub": "Native-level in both" }
     ]
@@ -186,6 +186,7 @@
       "fullstack": "Full-Stack"
     },
     "posts": {
+      "ai-coding-agents-fleet": { "title": "Running a fleet of AI coding agents across my own machines", "excerpt": "A small hub that hands real tasks to Claude Code agents on four PCs, and the guardrails that make it safe to leave running." }, "social-posting-without-bans": { "title": "We lost an Instagram account for posting too fast. Here are our rules now", "excerpt": "Pacing rules, one browser profile per brand and no automated engagement: how we keep four brands safe on social media." },
       "cutting-llm-costs": {
         "title": "Cutting LLM costs 60% without dumbing your product down",
         "excerpt": "Caching, routing, and right-sizing models. A practical playbook for keeping an AI feature cheap once real users show up."
@@ -222,7 +223,7 @@
     "ask": "Ask me about it",
     "meta": [
       { "k": "Role", "v": "Co-Founder · Full-stack" },
-      { "k": "Timeline", "v": "2022 — Present" },
+      { "k": "Timeline", "v": "2024 — Present" },
       { "k": "Type", "v": "Multi-tenant SaaS" },
       { "k": "Status", "v": "Live in production" }
     ],

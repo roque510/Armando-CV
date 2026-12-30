@@ -5,8 +5,12 @@ import subdomainsNextjs from "./articles/subdomains-nextjs";
 import privateRagOllama from "./articles/private-rag-ollama";
 import stripeBillingSaas from "./articles/stripe-billing-saas";
 import typeSafeEndToEnd from "./articles/type-safe-end-to-end";
+import aiCodingAgentsFleet from "./articles/ai-coding-agents-fleet";
+import socialPostingWithoutBans from "./articles/social-posting-without-bans";
 
 const LIST: Article[] = [
+  aiCodingAgentsFleet,
+  socialPostingWithoutBans,
   cuttingLlmCosts,
   multiTenantSaasSolo,
   subdomainsNextjs,
