@@ -309,5 +309,96 @@
     "nextLbl": "Siguiente caso de estudio",
     "nextTitle": "Forzive — SaaS de gestión de gimnasios",
     "nextCta": "Ver Forzive"
+  },
+  "Bento": {
+    "role": "Full-Stack Senior · Ingeniero Fundador · Fundador SaaS",
+    "title": "Construyo y lanzo productos de principio a fin.",
+    "lede": "Más de 13 años llevando software desde un repositorio vacío hasta clientes que pagan. Remoto desde Honduras, UTC‑6.",
+    "terminalLabel": "Terminal interactiva",
+    "prompt": "escribe help",
+    "years": "años lanzando software en producción",
+    "open": "Disponible para roles remotos",
+    "overlap": "Horario compatible con todo EE. UU.",
+    "stack": "Stack principal",
+    "previously": "Antes",
+    "previouslyNote": "Pagos, agendamiento de salud, plataformas SaaS",
+    "ctaLabel": "¿Buscas un ingeniero senior o fundador?",
+    "cta": "Hablemos",
+    "visit": "Visitar {name}",
+    "caseStudy": "Leer el caso de estudio",
+    "close": "Cerrar",
+    "themeLabel": "Tema",
+    "tip": "Tip: escribe theme matrix en la terminal",
+    "projects": {
+      "forzive": {
+        "meta": "Cofundador · 2024 – hoy",
+        "blurb": "SaaS para gimnasios con acceso biométrico y planificador con IA",
+        "sub": "Cofundador e ingeniero líder",
+        "points": [
+          "Plataforma multi-tenant en Next.js + Prisma + PostgreSQL con subdominio por gimnasio.",
+          "Acceso biométrico ZKTeco mediante una API multi-tenant, más un simulador del dispositivo.",
+          "Planificador de entrenamientos con la API de Claude; tiempo real con LISTEN/NOTIFY y Redis."
+        ]
+      },
+      "bevorah": {
+        "meta": "Fundador · 2026 – hoy",
+        "blurb": "SaaS de administración de alquileres",
+        "sub": "Fundador e ingeniero",
+        "points": [
+          "Unidades, inquilinos, contratos firmados, documentos, mantenimiento y control de rentas.",
+          "Pagos con tarjeta vía Stripe, más efectivo y transferencias con revisión de comprobante.",
+          "Llevé el lanzamiento yo mismo: SEO, campañas en Meta, video corto y ventas directas."
+        ]
+      },
+      "playflow": {
+        "meta": "Fundador · 2024 – hoy",
+        "blurb": "Plataforma de torneos para clubes",
+        "sub": "Fundador e ingeniero full-stack",
+        "points": [
+          "Llaves, calendario y torneos multicategoría en Next.js y Firebase.",
+          "Suscripciones con Stripe (planes y pruebas gratis), CRM de clubes y funciones con OpenAI."
+        ]
+      },
+      "gocaba": {
+        "meta": "Fundador · 2026 – hoy",
+        "blurb": "App de recepción para moteles por hora",
+        "sub": "Fundador e ingeniero",
+        "points": [
+          "Cuadrícula de habitaciones en vivo con check-in, check-out, extras y placas.",
+          "Cierre de turno con cuadre de caja en Lempiras, sin descuadres.",
+          "App QR en la habitación para el huésped; el dueño controla todo a distancia."
+        ]
+      },
+      "pilot": {
+        "meta": "Cómo trabajo",
+        "blurb": "Mi flota de agentes de IA: ellos programan, yo reviso y lanzo",
+        "sub": "Plataforma interna",
+        "points": [
+          "Hub y workers en TypeScript sobre WebSockets que ejecutan agentes de Claude Code en Windows, macOS y Linux.",
+          "Los agentes toman tareas y abren pull requests; yo reviso y hago merge.",
+          "Se controla desde Discord y una skill de Alexa; workers que se actualizan solos; Docker y GitHub Actions."
+        ]
+      }
+    },
+    "term": {
+      "welcome": "bienvenido a aroqueb.com",
+      "hint": "escribe help, o toca un comando abajo",
+      "help": "comandos:\n  whoami · projects · stack · resume · contact · lang\n  open <forzive|bevorah|playflow|gocaba|pilot>\n  theme <light|dark|matrix|synth|paper>\n  clear",
+      "whoami": "Armando Roque — ingeniero full-stack senior e ingeniero fundador.\n13+ años · fundador de Forzive, Bevorah, Playflow y Gocaba · UTC-6, remoto.",
+      "projects": "forzive/   bevorah/   playflow/   gocaba/   pilot/\n→ prueba: open forzive",
+      "stack": "typescript · react · next.js · node · postgres · prisma · aws · stripe · claude-api",
+      "contact": "roque09215@gmail.com\nlinkedin.com/in/armando-roque-547914133\ngithub.com/roque510",
+      "resume": "descargando resume.pdf … listo",
+      "themeSet": "tema → {name}",
+      "themeUnknown": "tema desconocido. prueba: light dark matrix synth paper",
+      "opening": "abriendo {name}…",
+      "noProject": "no existe ese proyecto. prueba: open forzive",
+      "notFound": "comando no encontrado: {cmd} · escribe help",
+      "sudoHire": "[sudo] permiso concedido ✓ abriendo tu correo…",
+      "sudo": "buen intento. armando no está en sudoers… a menos que lo contrates",
+      "exit": "no hay salida. mejor prueba open forzive",
+      "lang": "cambiando a inglés…",
+      "toastHire": "¡Buena elección! Hablemos."
+    }
   }
 }
