@@ -16,18 +16,17 @@ import {
 const EMAIL = "roque09215@gmail.com";
 const GITHUB = "https://github.com/roque510";
 const LINKEDIN = "https://www.linkedin.com/in/armando-roque-547914133/";
-const RESUME = "/Armando-Roque-Resume-2026.pdf";
-const RESUME_NAME = "Armando Roque - Resume 2026.pdf";
+import { RESUME as RESUME_BY_LOCALE, RESUME_NAME as RESUME_NAME_BY_LOCALE } from "@/content/profile";
 
 type NavItem = { key: string; href: string; hash?: boolean; route?: string };
 
 const NAV: NavItem[] = [
-  { key: "about", href: "/#about", hash: true },
-  { key: "skills", href: "/#skills", hash: true },
-  { key: "experience", href: "/#experience", hash: true },
-  { key: "work", href: "/#work", hash: true },
+  { key: "about", href: "/about", route: "/about" },
+  { key: "skills", href: "/skills", route: "/skills" },
+  { key: "experience", href: "/experience", route: "/experience" },
+  { key: "work", href: "/work", route: "/work" },
   { key: "blog", href: "/blog", route: "/blog" },
-  { key: "contact", href: "/#contact", hash: true },
+  { key: "contact", href: "/contact", route: "/contact" },
 ];
 
 export default function Header() {
@@ -151,8 +150,8 @@ export default function Header() {
             </a>
             <a
               className="btn btn-ghost btn-sm hide-md"
-              href={RESUME}
-              download={RESUME_NAME}
+              href={RESUME_BY_LOCALE[locale === "es" ? "es" : "en"]}
+              download={RESUME_NAME_BY_LOCALE[locale === "es" ? "es" : "en"]}
               data-evt="resume_download"
             >
               <DownloadIcon />
@@ -202,8 +201,8 @@ export default function Header() {
           </Link>
         ))}
         <a
-          href={RESUME}
-          download={RESUME_NAME}
+          href={RESUME_BY_LOCALE[locale === "es" ? "es" : "en"]}
+          download={RESUME_NAME_BY_LOCALE[locale === "es" ? "es" : "en"]}
           data-evt="resume_download"
           onClick={() => setDrawerOpen(false)}
         >

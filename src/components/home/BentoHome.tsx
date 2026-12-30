@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import s from "./BentoHome.module.css";
 
-const RESUME = "/Armando-Roque-Resume-2026.pdf";
+import { RESUME, RESUME_NAME } from "@/content/profile";
 const EMAIL = "roque09215@gmail.com";
 const SKINS = ["light", "dark", "matrix", "synth", "paper"] as const;
 type Skin = (typeof SKINS)[number];
@@ -95,8 +95,9 @@ export default function BentoHome() {
   };
   const downloadResume = () => {
     const a = document.createElement("a");
-    a.href = RESUME;
-    a.download = "Armando Roque - Resume.pdf";
+    const l = locale === "es" ? "es" : "en";
+    a.href = RESUME[l];
+    a.download = RESUME_NAME[l];
     a.click();
   };
 

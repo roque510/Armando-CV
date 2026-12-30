@@ -16,6 +16,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: Entry[] = [
     { path: "", changeFrequency: "monthly", priority: 1 },
     { path: "/blog", changeFrequency: "weekly", priority: 0.8 },
+    ...["/about", "/skills", "/experience", "/work", "/contact"].map((path) => ({
+      path,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     ...POSTS.map((p) => ({
       path: `/blog/${p.slug}`,
       lastModified: p.date,
